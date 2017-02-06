@@ -1,0 +1,22 @@
+## Guidelines
+Contributions are always welcome. In fact, they are vital to the growth of a young project like RxGo. However, to make this a smooth collaboration experience for everyone and to maintain the quality of the code, here is a few things to consider before and after making a pull request:
+
+### Open an issue
+This is to encourage discussions and reach a sound design decision before implementing an additional feature or fixing a bug.
+
+### Create a feature branch
+Always create a branch dedicated to the feature or fix you intend to be merged into the base repository and keep it clean and commits minimal. 
+
+### Squash your commits
+It is asked that you [squash your commits](https://github.com/blog/2141-squash-your-commits) down to a few, or one, discreet change sets before submitting a pull request. Fixing a bug will usually only need one commit, while a larger feature might contain a couple of separate improvements that is easier to track through different commits.
+
+### Include some comments
+It is not mandatory but rather nice to have a short comment accompanying a pull request. We're all humans here and sometime we lose tracks of things.
+
+### Write nice code
+Try to write idiomatic code according to [Go style guide](https://github.com/golang/go/wiki/CodeReviewComments). Also, see this project style guide for project-specific idioms (when in doubt, consult the first).
+
+### Star and watch us
+Lastly but important, starring and watching our project are also contributions.
+
+
