@@ -10,7 +10,7 @@ To create an `Observable`, import the package:
 import "github.com/jochasinga/rx/observable"
 
 ```
-The following are a few operators used to build an `Observable`:
+The following are operators used to build an `Observable`:
 
 ### Just
 create an Observable that emits a particular item.    
@@ -82,4 +82,14 @@ op3 := func() interface{} {
 stream := observable.Start(op1, op2, op3)  // order of arguments does not matter.
 
 ```
+
+### Empty
+create an Observable that emits no items but terminates normally
+
+<img src="http://reactivex.io/documentation/operators/images/empty.c.png" width="600" />
+
+The `Empty` operator generates Observables with very specific and limited behavior. These are useful for testing purposes, and sometimes also for combining with other Observables or as parameters to operators that expect other Observables as parameters. 
+
+## Interval
+
 
