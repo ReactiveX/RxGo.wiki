@@ -1,5 +1,5 @@
 ## Guidelines
-Contributions are always welcome. In fact, they are vital to the growth of a young project like RxGo. However, to make this a smooth collaboration experience for everyone and to maintain the quality of the code, here is a few things to consider before and after making a pull request:
+Contributions are always welcome. In fact, yours can shape the project this young. However, to make this a smooth collaboration experience for everyone and to maintain the quality of the code, here is a few things to consider before and after making a pull request:
 
 ### Open an issue
 This is to encourage discussions and reach a sound design decision before implementing an additional feature or fixing a bug.
@@ -15,6 +15,9 @@ It is not mandatory but rather nice to have a short comment accompanying a pull 
 
 ### Write nice code
 Try to write idiomatic code according to [Go style guide](https://github.com/golang/go/wiki/CodeReviewComments). Also, see this project style guide for project-specific idioms (when in doubt, consult the first).
+
+### Submit your PR to dev
+This way we can make sure only really stable and healthy code stays in master branch.
 
 ### Star and watch us
 Lastly but important, starring and watching our project are also contributions.
