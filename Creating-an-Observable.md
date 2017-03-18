@@ -95,19 +95,17 @@ create an Observable that emits a sequence of integers spaced by a given time in
 
 <img src="http://reactivex.io/documentation/operators/images/interval.c.png" width="600" />
 
-The `Interval` operator returns an Observable that emits an infinite sequence of ascending integers, with a constant interval of time of your choosing between emissions. Since this goes on infinitely on another goroutine, a clean way to use this operator is to either provide a `timeout` duration inject a `chan struct{}` in order to terminate it later.
+The `Interval` operator returns an Observable that emits an infinite sequence of ascending integers, with a constant interval of time of your choosing between emissions. Since this goes on infinitely on another goroutine, a clean way to use this operator is to inject a`chan struct{}` as the first argument in order to send a "TERM" signal to the goroutine.
 
 ```go
 
+// Emit incremental number every 2 seconds
 done := make(chan struct{})
-s := observable.Interval(nil, 10 * time.Second) 
-
-// OR
-
-s = observable.Interval(done, nil)
+s := observable.Interval(done, 2 * time.Second) 
 
 ```
 
-`nil` needs to be passed in explicitly thus to remind the caller for a potential memory leak from a long-running goroutine.
+`nil` needs to be passed in explicitly if no `term` channel is to be provided to remind the caller of a potential memory leak from a long-running goroutine.
+
 
 
