@@ -91,5 +91,11 @@ create an Observable that emits no items but terminates normally
 The `Empty` operator generates Observables with very specific and limited behavior. These are useful for testing purposes, and sometimes also for combining with other Observables or as parameters to operators that expect other Observables as parameters. 
 
 ## Interval
+create an Observable that emits a sequence of integers spaced by a given time interval
+
+<img src="http://reactivex.io/documentation/operators/images/interval.c.png" width="600" />
+
+The `Interval` operator returns an Observable that emits an infinite sequence of ascending integers, with a constant interval of time of your choosing between emissions. Since this goes on infinitely on another goroutine, a clean way to use this operator 
+
 
 
