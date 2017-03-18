@@ -1,6 +1,12 @@
 ## Guidelines
 Contributions are always welcome. In fact, yours can shape the project this young. However, to make this a smooth collaboration experience for everyone and to maintain the quality of the code, here is a few things to consider before and after making a pull request:
 
+### Is it a feature or a patch?
+Before contributing, ask yourself if the change you're working on is a feature or a patch. A feature (like a new operator, function, etc.) needs a unit test with it, while a patch (like fixing a typo in `README.md`) may not. For small typos, it is always a good idea to just [email me](sendto:jo.chasinga@gmailcom) about it so we don't clutter the branch with super small changes.
+
+### Include a unit test
+Any change in the code other than small patches won't be accepted without a unit test. We use [testify/assert](https://github.com/stretchr/testify#assert-package) for the test.
+
 ### Read these great tips
 
 https://github.com/erlang/otp/wiki/Writing-good-commit-messages    
@@ -14,7 +20,7 @@ There is no rigid rule or anything, just remember that a brief, succinct commit 
 If you would like to be more elaborate, please see the first link on how to add that to the commit description.
 
 ### Open an issue
-This is to encourage discussions and reach a sound design decision before implementing an additional feature or fixing a bug.
+This is to encourage discussions and reach a sound design decision before implementing an additional feature or fixing a bug. If you're proposing a new feature, make it obvious in the subject.
 
 ### Create a feature branch
 Always create a branch dedicated to the feature or fix you intend to be merged into the base repository and keep it clean and commits minimal. 
