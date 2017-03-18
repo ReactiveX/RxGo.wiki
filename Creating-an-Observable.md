@@ -107,5 +107,22 @@ s := observable.Interval(done, 2 * time.Second)
 
 `nil` needs to be passed in explicitly if no `term` channel is to be provided to remind the caller of a potential memory leak from a long-running goroutine.
 
+##Range
+
+create an Observable that emits a particular range of sequential integers
+
+<img src="http://reactivex.io/documentation/operators/images/range.c.png" />
+
+```go
+
+s := observable.Range(1, 100)
+wait := s.Subscribe(handlers.NextFunc(func(item) {
+        fmt.Println(item)
+}))
+<-wait
+
+// => print out 1 to 99
+
+```
 
 
