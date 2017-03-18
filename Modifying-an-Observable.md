@@ -1,6 +1,6 @@
 ## Modifying an Observable
 
-When we say "modifying an `Observable`", what we mean is "creating a new `Observable` consisting of modified items". *RxGo* does not rely on pointers and always return a new instance in a functional sense. This means that in the following code, `s2` is a new instance of `Observable` created `Filter` operator of `s1`:
+When we say _modifying an `Observable`_, what we mean is _creating a new `Observable` consisting of modified items_. **RxGo** does not rely on pointers and always return a new stream in a functional sense. This means that in the following code, `s2` is a new instance of `Observable` created `Filter` operator of `s1`:
 
 ```go
 
