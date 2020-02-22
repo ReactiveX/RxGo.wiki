@@ -19,7 +19,7 @@ observable := rxgo.Interval(rxgo.WithDuration(time.Millisecond))
 1
 2
 3
-etc.
+...
 ```
 
 ## Options
