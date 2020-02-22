@@ -9,16 +9,16 @@ Create an Observable that emits a sequence of integers spaced by a particular ti
 ## Example
 
 ```go
-observable := rxgo.Interval(rxgo.WithDuration(time.Millisecond))
+observable := rxgo.Interval(rxgo.WithDuration(5 * time.Second))
 ```
 
 * Output:
 
 ```
-0
-1
-2
-3
+0 // At second 5
+1 // At second 10
+2 // At second 15
+3 // At second 20
 ...
 ```
 
