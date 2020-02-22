@@ -37,3 +37,11 @@ https://github.com/ReactiveX/RxGo/wiki/Options#withpool
 ### WithCPUPool
 
 https://github.com/ReactiveX/RxGo/wiki/Options#withcpupool
+
+### WithObservationStrategy
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withobservationstrategy
+
+### WithErrorStrategy
+
+https://github.com/ReactiveX/RxGo/wiki/Options#witherrorstrategy
