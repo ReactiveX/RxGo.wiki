@@ -2,7 +2,7 @@
 
 ## Overview
 
-Determine whether all items emitted by an Observable meet some criteria.
+Emit only the first item emitted by an Observable.
 
 ![](http://reactivex.io/documentation/operators/images/first.png)
 
@@ -31,11 +31,3 @@ https://github.com/ReactiveX/RxGo/wiki/Options#withcontext
 ### WithObservationStrategy
 
 https://github.com/ReactiveX/RxGo/wiki/Options#withobservationstrategy
-
-### WithPool
-
-https://github.com/ReactiveX/RxGo/wiki/Options#withpool
-
-### WithCPUPool
-
-https://github.com/ReactiveX/RxGo/wiki/Options#withcpupool
