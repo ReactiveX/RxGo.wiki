@@ -9,8 +9,7 @@ BufferWithCount returns an Observable that emits buffers of items it collects fr
 ## Example
 
 ```go
-observable := rxgo.Just([]interface{}{1, 2, 3, 4}).
-	BufferWithCount(3)
+observable := rxgo.Just([]interface{}{1, 2, 3, 4}).BufferWithCount(3)
 ```
 
 * Output:
