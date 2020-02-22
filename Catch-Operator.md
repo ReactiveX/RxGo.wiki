@@ -12,7 +12,7 @@ Recover from an error by continuing the sequence without error.
 
 ## Example
 
-### OnErrorResumeNext
+### OnErrorResumeNext
 
 ```go
 observable := rxgo.Just([]interface{}{1, 2, errors.New("foo")}).
@@ -30,7 +30,7 @@ observable := rxgo.Just([]interface{}{1, 2, errors.New("foo")}).
 4
 ```
 
-### OnErrorReturn
+### OnErrorReturn
 
 ```go
 observable := rxgo.Just([]interface{}{1, errors.New("2"), 3, errors.New("4"), 5}).
@@ -49,7 +49,7 @@ observable := rxgo.Just([]interface{}{1, errors.New("2"), 3, errors.New("4"), 5}
 5
 ```
 
-### OnErrorReturnItem
+### OnErrorReturnItem
 
 ```go
 observable := rxgo.Just([]interface{}{1, errors.New("2"), 3, errors.New("4"), 5}).
