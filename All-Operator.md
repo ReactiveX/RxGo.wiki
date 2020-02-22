@@ -32,6 +32,14 @@ https://github.com/ReactiveX/RxGo/wiki/Options#withbufferedchannel
 
 https://github.com/ReactiveX/RxGo/wiki/Options#withcontext
 
+### WithObservationStrategy
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withobservationstrategy
+
+### WithErrorStrategy
+
+https://github.com/ReactiveX/RxGo/wiki/Options#witherrorstrategy
+
 ### WithPool
 
 https://github.com/ReactiveX/RxGo/wiki/Options#withpool
