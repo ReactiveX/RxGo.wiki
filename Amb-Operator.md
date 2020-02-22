@@ -28,3 +28,13 @@ or
 5
 6
 ```
+
+## Options
+
+### WithBufferedChannel
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withbufferedchannel
+
+### WithContext
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withcontext
