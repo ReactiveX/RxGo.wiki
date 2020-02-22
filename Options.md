@@ -5,7 +5,7 @@
 Configure the capacity of the output channel.
 
 ```go
-rxgo.WithContext(1)
+rxgo. WithBufferedChannel(1) // Create a buffered channel with a 1 capacity
 ```
 
 ## WithContext
@@ -14,4 +14,20 @@ Allows passing a context. The Observable will listen to its done signal to close
 
 ```go
 rxgo.WithContext(ctx)
+```
+
+## WithPool
+
+Convert the operator in a parallel operator and specify the number of concurrent goroutines.
+
+```go
+rxgo.WithPool(8) // Creates a pool of 8 goroutines
+```
+
+## WithCPUPool
+
+Convert the operator in a parallel operator and specify the number of concurrent goroutines as `runtime.NumCPU()`.
+
+```go
+rxgo.WithCPUPool()
 ```
