@@ -17,5 +17,10 @@ observable := rxgo.Amb([]rxgo.Observable{
 
 * Output:
 
-`1 2 3` or `4 5 6`
-
+```
+1 2 3
+```
+or
+```
+4 5 6
+```
