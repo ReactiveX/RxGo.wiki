@@ -4,7 +4,7 @@
 
 Create an Observable that emits no items and terminates with an error.
 
-![](http://reactivex.io/documentation/operators/images/thrown.png)
+![](http://reactivex.io/documentation/operators/images/throw.c.png)
 
 ## Example
 
