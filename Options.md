@@ -35,16 +35,16 @@ rxgo.WithObservation(rxgo.Eager)
 * Stop (default): stop processing if the Observable produces an error.
 
 ```go
-rxgo.FromEventSource(ch, rxgo.WithBackPressureStrategy(rxgo.Block))
+rxgo.WithErrorStrategy(rxgo.Stop)
 ```
 
 * Continue: continue processing items if the Observable produces an error.
 
-This strategy is propagated to the parent(s) Observable(s).
-
 ```go
-rxgo.FromEventSource(ch, rxgo.WithBackPressureStrategy(rxgo.Drop))
+rxgo.WithErrorStrategy(rxgo.Continue)
 ```
+
+This strategy is propagated to the parent(s) Observable(s).
 
 ## WithPool
 
