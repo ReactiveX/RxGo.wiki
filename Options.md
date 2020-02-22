@@ -5,7 +5,7 @@
 Configure the capacity of the output channel.
 
 ```go
-rxgo. WithBufferedChannel(1) // Create a buffered channel with a 1 capacity
+rxgo.WithBufferedChannel(1) // Create a buffered channel with a 1 capacity
 ```
 
 ## WithContext
@@ -15,6 +15,10 @@ Allows passing a context. The Observable will listen to its done signal to close
 ```go
 rxgo.WithContext(ctx)
 ```
+
+## WithEagerObservation
+
+
 
 ## WithPool
 
