@@ -20,14 +20,6 @@ observable := rxgo.Just([]interface{}{1, 2, 3, 4}).
 4
 ```
 
-* Output:
-
-```
-1 2 nil
-3 4 nil
-5 6 nil
-```
-
 ## Options
 
 ### WithBufferedChannel
