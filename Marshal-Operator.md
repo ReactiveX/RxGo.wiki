@@ -10,6 +10,7 @@ Transform the items emitted by an Observable by applying a marshaller function (
 type customer struct {
 	ID int `json:"id"`
 }
+
 observable := rxgo.Just([]customer{
 	{
 		ID: 1,
