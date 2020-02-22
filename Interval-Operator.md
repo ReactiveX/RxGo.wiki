@@ -15,10 +15,10 @@ observable := rxgo.Interval(rxgo.WithDuration(5 * time.Second))
 * Output:
 
 ```
-0 // At second 5
-1 // At second 10
-2 // At second 15
-3 // At second 20
+0 // After 5 seconds
+1 // After 10 seconds
+2 // After 15 seconds
+3 // After 20 seconds
 ...
 ```
 
