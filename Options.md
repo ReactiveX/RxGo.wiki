@@ -16,12 +16,34 @@ Allows passing a context. The Observable will listen to its done signal to close
 rxgo.WithContext(ctx)
 ```
 
-## WithEagerObservation
+## WithObservationStrategy
 
-By default, an Observable is consumed lazily (when an Observer subscribes). Yet, it is possible to configure an eager observation (when the Observable is created) this way:
+* Lazy (default): consume when an Observer starts to subscribe.
 
 ```go
-rxgo.WithEagerObservation()
+rxgo.WithObservation(rxgo.Lazy)
+```
+
+* Eager: consumer when the Observable is created:
+
+```go
+rxgo.WithObservation(rxgo.Eager)
+```
+
+## WithErrorStrategy
+
+* Stop (default): stop processing if the Observable produces an error.
+
+```go
+rxgo.FromEventSource(ch, rxgo.WithBackPressureStrategy(rxgo.Block))
+```
+
+* Continue: continue processing items if the Observable produces an error.
+
+This strategy is propagated to the parent(s) Observable(s).
+
+```go
+rxgo.FromEventSource(ch, rxgo.WithBackPressureStrategy(rxgo.Drop))
 ```
 
 ## WithPool
