@@ -30,3 +30,13 @@ observable := rxgo.CombineLatest(func(i ...interface{}) interface{} {
 12
 13
 ```
+
+## Options
+
+### WithBufferedChannel
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withbufferedchannel
+
+### WithContext
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withcontext
