@@ -15,7 +15,7 @@ The items are consumed as soon as the observable is created. An Observer will se
 
 ## Options
 
-### Back Pressure
+### WithBackPressureStrategy
 
 * Block (default): block until the Observer is ready to consume the next item.
 
@@ -28,3 +28,11 @@ rxgo.FromEventSource(ch, rxgo.WithBackPressureStrategy(rxgo.Block))
 ```go
 rxgo.FromEventSource(ch, rxgo.WithBackPressureStrategy(rxgo.Drop))
 ```
+
+### WithBufferedChannel
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withbufferedchannel
+
+### WithContext
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withcontext
