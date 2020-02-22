@@ -16,9 +16,13 @@ Allows passing a context. The Observable will listen to its done signal to close
 rxgo.WithContext(ctx)
 ```
 
-## WithEagerObservation
+## WithEagerObservation
 
+By default, an Observable is consumed lazily (when an Observer subscribes). Yet, it is possible to configure an eager observation (when the Observable is created) this way:
 
+```go
+rxgo.WithEagerObservation()
+```
 
 ## WithPool
 
