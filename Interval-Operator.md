@@ -24,7 +24,9 @@ etc.
 
 ## Options
 
-### With
+### WithBufferedChannel
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withbufferedchannel
 
 ### WithContext
 
