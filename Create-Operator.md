@@ -30,3 +30,13 @@ There are two ways to close the Observable:
 * Calling the `done()` function.
 
 Yet, as we can pass multiple producers, using the `done()` function is the recommended approach.
+
+## Options
+
+### WithBufferedChannel
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withbufferedchannel
+
+### WithContext
+
+https://github.com/ReactiveX/RxGo/wiki/Options#withcontext
